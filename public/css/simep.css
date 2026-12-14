@@ -1,0 +1,249 @@
+@font-face {
+    font-family: Poppins;
+    src: url("../fonts/Poppins-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: Poppins;
+    src: url("../fonts/Poppins-SemiBold.ttf") format("truetype");
+    font-weight: 600;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: Poppins;
+    src: url("../fonts/Poppins-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-display: swap;
+}
+
+body {
+    font-family: Poppins, Arial, sans-serif;
+}
+
+.header {
+    position: relative;
+    min-height: 85px;
+    height: auto;
+    padding: 10px 0;
+    background: #2e428b;
+}
+
+.header .logo img {
+    width: 170px;
+    max-height: 58px;
+    object-fit: contain;
+}
+
+.header .logo {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    border-radius: 4px;
+    background: #fff;
+}
+
+.header .navigation {
+    float: none;
+}
+
+.header .navigation .navbar-nav {
+    align-items: center;
+}
+
+.header .navigation .nav-link {
+    padding: 10px 18px !important;
+}
+
+.header .nav-logout {
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    font: inherit;
+}
+
+.app-main {
+    min-height: calc(100vh - 155px);
+}
+
+.app-main .titlepage h1,
+.app-main .titlepage h2 {
+    color: #0087bd;
+    font-family: Poppins, Arial, sans-serif;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.app-main .titlepage h1 {
+    font-size: 34px;
+}
+
+.app-main .titlepage h2 {
+    font-size: 32px;
+}
+
+.app-main .titlepage p {
+    color: #4c4b4b;
+}
+
+.guarantee {
+    padding: 55px 0 35px;
+}
+
+.project-card {
+    height: calc(100% - 30px);
+    padding: 22px 18px;
+    border-radius: 6px;
+    box-shadow: 0 0 24px rgba(30, 30, 29, 0.08);
+}
+
+.project-card .guarantee-box {
+    margin-bottom: 20px;
+}
+
+.project-card .guarantee-box i {
+    width: 150px;
+    height: 150px;
+}
+
+.project-card .guarantee-box h3 {
+    min-height: 58px;
+    padding-top: 20px;
+    line-height: 1.45;
+}
+
+.project-card .read_more {
+    margin-top: 5px;
+}
+
+.contact {
+    padding: 55px 0 65px;
+}
+
+.login-panel,
+.content-panel {
+    padding: 28px;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 0 30px rgba(30, 30, 29, 0.08);
+}
+
+.login-panel {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.login-panel .main_form .login {
+    margin-bottom: 12px;
+}
+
+.login-panel .main_form .send_btn {
+    border: 0;
+}
+
+.content-panel {
+    margin-bottom: 24px;
+}
+
+.content-panel h2,
+.content-panel h3 {
+    color: #2e428b;
+}
+
+.content-panel h2 {
+    margin-bottom: 12px;
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.content-panel h3 {
+    margin: 22px 0 8px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.content-panel p,
+.content-panel li {
+    color: #4c4b4b;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.content-panel li {
+    margin-bottom: 12px;
+}
+
+.content-panel .action-link {
+    display: inline-block;
+    margin: 4px 12px 4px 0;
+    color: #2e428b;
+    font-weight: 600;
+}
+
+.content-panel .action-link:hover {
+    color: #0087bd;
+}
+
+.content-panel .table {
+    margin-bottom: 0;
+}
+
+.content-panel .table th {
+    color: #2e428b;
+    font-weight: 600;
+}
+
+.form-control,
+.content-panel input,
+.content-panel select,
+.content-panel textarea {
+    border-color: #c8d0e2;
+}
+
+.form-control:focus,
+.content-panel input:focus,
+.content-panel select:focus,
+.content-panel textarea:focus {
+    border-color: #52a5fe !important;
+    box-shadow: 0 0 0 0.2rem rgba(82, 165, 254, 0.2);
+}
+
+.app-main .footer {
+    margin-top: 0;
+}
+
+.alert {
+    padding: 12px 16px;
+    border-radius: 4px;
+}
+
+.alert-danger {
+    color: #842029;
+    background: #f8d7da;
+}
+
+.status-message {
+    color: #176b3a !important;
+    font-weight: 600;
+}
+
+@media (max-width: 767px) {
+    .header .navigation {
+        width: 100%;
+    }
+
+    .header .navigation .navbar-nav {
+        align-items: flex-start;
+    }
+
+    .project-card .guarantee-box h3 {
+        min-height: 0;
+    }
+
+    .login-panel,
+    .content-panel {
+        padding: 20px;
+    }
+}
